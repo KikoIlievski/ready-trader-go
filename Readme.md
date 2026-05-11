@@ -1,5 +1,8 @@
 # Ready Trader Go
 
+> [!IMPORTANT]  
+> Submitted autotrader is `autotrader3.py`. Run using command `python3 rtg.py run autotrader3.py` once you have completed the setup steps detailed in this readme.
+
 ## IT'S READY TRADER GO TIME
 
 Welcome to the ultimate team student trading competition. Competitors get to
